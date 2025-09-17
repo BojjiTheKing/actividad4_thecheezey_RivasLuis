@@ -21,7 +21,7 @@ class PaginaLogin : AppCompatActivity() {
 
         val btnInicio = findViewById<Button>(R.id.btnSignin)
         btnInicio.setOnClickListener {
-            val intent = Intent(this, MainActivity::class.java)
+            val intent = Intent(this, PaginaSeleccion::class.java)
             startActivity(intent)
         }
     }
